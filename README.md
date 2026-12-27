@@ -2,14 +2,16 @@
 
 **Researcher at TU Dresden – Institute of Lightweight Engineering and Polymer Technology (ILK)**  
 
->  *Turning microstructure data into materials science that even machines can understand.*
+>  *Making **heterogeneous materials** understandable – with **probabilistic machine learning**.*
 
-Composite Materials | Machine Learning | 3D-Segementation | Microstructure Modeling
+Composite Materials | Machine Learning | 3D-Segmentation | Microstructure Modeling
 
 
 ![Field](https://img.shields.io/badge/Field-Composite%20Materials-2E8B57)
 [![ORCID](https://img.shields.io/badge/ORCID-Profile-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-6817-1020)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=toF-5J0AAAAJ&hl=de)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Christian-Duereth-3)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2)](https://www.linkedin.com/in/christianduereth)
 
 </div>
 
@@ -45,6 +47,7 @@ Composite Materials | Machine Learning | 3D-Segementation | Microstructure Model
 |------|-------------|
 | [![GitHub](https://img.shields.io/badge/GitHub-FFTjax-181717?logo=github&logoColor=white)](https://github.com/choROPeNt/FFTjax) | FFT-based spectral solvers for mechanics and materials modeling implemented in JAX |
 | [![GitHub](https://img.shields.io/badge/GitHub-3Dseg-181717?logo=github&logoColor=white)](https://github.com/choROPeNt/3dseg)| PyTorch-based utilities for 3D segmentation of volumetric datasets |
+| [![GitHub](https://img.shields.io/badge/GitHub-MatMorphGen-181717?logo=github&logoColor=white)](https://github.com/choROPeNt/MatMorphGen)| Controllable generation of periodic microstructures in JAX |
 | [![GitHub](https://img.shields.io/badge/GitHub-improveddiffusion-181717?logo=github&logoColor=white)](https://github.com/choROPeNt/improved-diffusion)| Diffusion models for generating realistic textile architectures and microstructure fields |
 
 ---
@@ -101,7 +104,7 @@ TU Dresden – Institute of Lightweight Engineering and Polymer Technology (ILK)
 Christian Düreth  
 
 
-[![Email](https://img.shields.io/badge/Contact-Email-555555?logo=minutemailer&logoColor=white)](mailto:christian.duereth@tu-dresden.de)
+[![Email](https://img.shields.io/badge/Contact-Email-555555?logo=minutemailer&logoColor=white)](mailto:christian.duereth@pm.me)
 
 
 
