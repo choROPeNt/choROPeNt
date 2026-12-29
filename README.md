@@ -2,7 +2,7 @@
 
 **Researcher at TU Dresden – Institute of Lightweight Engineering and Polymer Technology (ILK)**  
 
->  *Making **heterogeneous materials** predictable – with **fast, probabilistic machine learning**.*
+>  *Making **heterogeneous materials** predictable – with **fast simulation** & **probabilistic machine learning**.*
 
 Composite Materials | Probabilistic Machine Learning | Generative Models | FFT-based Simulation | GPU Computing
 
