@@ -2,9 +2,9 @@
 
 **Researcher at TU Dresden – Institute of Lightweight Engineering and Polymer Technology (ILK)**  
 
->  *Making **heterogeneous materials** understandable – with **probabilistic machine learning**.*
+>  *Making **heterogeneous materials** predictable – with **fast, probabilistic machine learning**.*
 
-Composite Materials | Machine Learning | 3D-Segmentation | Microstructure Modeling
+Composite Materials | Probabilistic Machine Learning | Generative Models | FFT-based Simulation | GPU Computing
 
 
 ![Field](https://img.shields.io/badge/Field-Composite%20Materials-2E8B57)
